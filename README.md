@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ayushi Kumari
 
-<!--
-**ayushikumari76/ayushikumari76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year B.Tech student in Industrial Internet of Things at the University School of Automation & Robotics, GGSIPU, Delhi, graduating in 2027. I build responsive web interfaces and I'm looking for a frontend, web or software developer internship or entry-level role.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** JavaScript, Java, C, SQL, HTML5, CSS3
+- **Frameworks and libraries:** React.js, Node.js, Bootstrap
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, VS Code
+
+## On this profile
+
+- [**college-compare-ui**](https://github.com/ayushikumari76/college-compare-ui): a responsive college comparison page built with Next.js, React, TypeScript and Tailwind CSS
+- [**html-practice**](https://github.com/ayushikumari76/html-practice): small HTML practice pages
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/ayushikumari880)
